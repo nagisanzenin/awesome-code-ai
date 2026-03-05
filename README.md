@@ -43,6 +43,7 @@ A list of AI coding tools (assistants, completion, refactoring, etc.).
 - [Cursor](https://www.cursor.sh/) - Code editor built for pair programming with a language model.
 - [Cline](https://cline.bot/) - Autonomous coding agent that can use your CLI and editor.
 - [Claude Code](https://www.anthropic.com/claude-code) - Agentic coding tool that lives in your terminal.
+- [Production Grade](https://github.com/nagisanzenin/claude-code-production-grade-plugin) - Plugin for Claude Code that orchestrates 14 AI agents through a full development lifecycle — requirements, architecture, backend, frontend, testing, security, infrastructure, documentation. Two-wave parallel execution.
 - [Windsurf](https://windsurf.com/) - IDE optimized for collaboration between developers and assistants.
 - [Wizi](https://github.com/wizi-ai/code-search) - Code search across repositories with natural language.
 - [Phind](https://www.phind.com/) - Search engine optimized for developers and technical questions.
